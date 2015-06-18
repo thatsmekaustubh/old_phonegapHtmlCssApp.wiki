@@ -1,0 +1,1 @@
+As I was wondering what can I make which is mainly UI based content delivery in phonegap. It clicked to create a devotional app of Hanuman Chalisa
